@@ -72,11 +72,8 @@ app.use(errorHandler);
 // ── Socket.IO (real-time) ─────────────────────────────────
 const io = new Server(server, {
   cors: {
-    origin: (origin, cb) => {
-      if (isAllowedOrigin(origin)) return cb(null, true);
-      cb(new Error(`CORS policy violation: ${origin}`));
-    },
-    methods: ['GET', 'POST'],
+    origin: '*',
+    methods: ['GET', 'POST']
   },
   pingTimeout: 30000,
 });
@@ -127,7 +124,7 @@ async function main() {
   }
 
   server.listen(PORT, '0.0.0.0', () => {
-    console.log(`\n🚀 BookShelf Pro API running on port ${PORT}`);
+    console.log(`\n🚀 BookShelf Pro API running on port ${APP_PORT}`);
     console.log(`   Environment: ${process.env.NODE_ENV || 'development'}`);
     console.log(`   Health: http://localhost:${PORT}/health\n`);
   });
