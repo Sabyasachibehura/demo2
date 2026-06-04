@@ -8,7 +8,7 @@ const pool = mysql.createPool({
   port:               parseInt(process.env.PORT) || 3306,
   user:               process.env.DB_USER     || 'root',
   password:           process.env.DB_PASSWORD || '',
-  database:           process.env.DB_NAME     || 'bookshelf_pro',
+  database:           process.env.DB_NAME     || 'booksapp',
   waitForConnections: true,
   connectionLimit:    20,
   queueLimit:         0,
