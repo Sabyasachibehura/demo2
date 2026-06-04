@@ -1,7 +1,7 @@
 import axios from 'axios';
 import { io } from 'socket.io-client';
 
-const BASE = process.env.REACT_APP_API_URL || 'https://4ht5ll6v-8080.inc1.devtunnels.ms/api';
+const BASE = process.env.REACT_APP_API_URL || '/api';
 
 export const api = axios.create({
   baseURL: BASE,
@@ -45,7 +45,7 @@ export const authApi = {
   me: () => api.get('/auth/me'),
 };
 
-const SOCKET_URL = process.env.REACT_APP_SOCKET_URL || 'https://4ht5ll6v-8080.inc1.devtunnels.ms/';
+const SOCKET_URL = process.env.REACT_APP_SOCKET_URL || '/socket.io';
 
 export const socket = io(SOCKET_URL, {
   autoConnect: false,
