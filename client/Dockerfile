@@ -17,7 +17,7 @@ FROM nginx:alpine
 RUN rm /etc/nginx/conf.d/default.conf
 
 # Copy your custom nginx config
-COPY proxy.conf /etc/nginx/conf.d/default.conf
+COPY nginx.conf /etc/nginx/conf.d/default.conf
 
 # Copy build files to nginx html directory
 COPY --from=build /app/build /usr/share/nginx/html
