@@ -124,7 +124,7 @@ async function main() {
   }
 
   server.listen(PORT, '0.0.0.0', () => {
-    console.log(`\n🚀 BookShelf Pro API running on port ${APP_PORT}`);
+    console.log(`\n🚀 BookShelf Pro API running on port ${PORT}`);
     console.log(`   Environment: ${process.env.NODE_ENV || 'development'}`);
     console.log(`   Health: http://localhost:${PORT}/health\n`);
   });
