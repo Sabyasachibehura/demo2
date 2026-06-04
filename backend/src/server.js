@@ -14,7 +14,7 @@ import { errorHandler, notFound } from './middleware/errors.js';
 
 const app    = express();
 const server = createServer(app);
-const PORT   = process.env.PORT || 80;
+const PORT   = process.env.APP_PORT || 80;
 
 app.set('trust proxy', 1);
 
